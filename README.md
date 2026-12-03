@@ -1,1 +1,2 @@
-# bootcampDE_semana2
+Readme
+más información
